@@ -1,0 +1,16 @@
+[package]
+name = "wgpu-texture-minimal"
+version = "0.0.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+wgpu = { path = "../../../wgpu/wgpu" }
+wgputoy = { path = "../.." }
+tokio = { version = "1.27.0", features = ["full"] }
+bytemuck = "1"
+
+[[bin]]
+name = "minimal_test"
+path = "src/minimal_test.rs"
