@@ -25,13 +25,13 @@ thiserror = "2.0.12"
 minijinja = "2.11.0"
 
 [dependencies.dioxus-native]
-path = "../../../dioxus/packages/native"
+git = "https://github.com/cyrup-ai/dioxus"
 
 [dependencies.dioxus]
-path = "../../../dioxus/packages/dioxus"
+git = "https://github.com/cyrup-ai/dioxus"
 
 [dependencies.wgpu]
-path = "../../../wgpu/wgpu"
+git = "https://github.com/cyrup-ai/wgpu"
 
 [dependencies.wgputoy]
 path = "../.."
